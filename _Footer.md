@@ -1,1 +1,1 @@
-<div align="center">Copyright 2018-2019 David Yin
+<div align="center">Copyright 2019 David Yin
