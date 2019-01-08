@@ -1,6 +1,7 @@
 # TreeATE
 TreeATE是Tree Automatic Test Equipment的缩写，专注服务于工厂成品或半成品测试自动化的一种开源软件工具平台。详见Github：https://github.com/WilliamYinwei/TreeATE
-也可以参加中文Blog专栏TreeATE：https://blog.csdn.net/vivasoft/column/info/31202
+也可以参见中文Blog专栏TreeATE：https://blog.csdn.net/vivasoft/column/info/31202
+也可以通过willage.yin@163.com与作者联系。
 
 目标
 -------------------------------------------------------------------------------
